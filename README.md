@@ -93,3 +93,5 @@ Models without a price show up as "no price for …" instead of being silently c
 24 tests: each reader against fixtures in the real schema (including Gemini patch/rewind/remove/reorder replay, Codex per-response usage records and exit codes, Claude usage de-duplication), truncated and unknown lines, cost math, redaction, HTML/JSON output, discovery in a fake home directory, and every CLI command.
 
 MIT licensed.
+
+If this helped you find out where a session went wrong, a star or a follow is appreciated.
